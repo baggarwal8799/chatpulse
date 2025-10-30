@@ -1,0 +1,67 @@
+# Operating System
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node
+node_modules/
+dist/
+build/
+out/
+coverage/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnp.js
+.pnp.cjs
+# Do NOT ignore lock files (package-lock.json, yarn.lock) by default
+
+# Environment files
+.env
+.env.*.local
+.env.local
+.env.production
+.env.test
+
+# TypeScript
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.iml
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+env/
+venv/
+.venv/
+
+# Java / Maven / Gradle
+target/
+*.class
+
+# Misc
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Secrets / keys
+*.pem
+*.key
+secrets*.json

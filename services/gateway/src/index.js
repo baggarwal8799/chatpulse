@@ -1,6 +1,7 @@
 import express from "express";
 import dotenv from "dotenv";
 dotenv.config();
+import { verifyToken } from "./middleware/auth.js";
 import { initDB } from "./config/db.js";
 import { initRedis } from "./config/redis.js";
 import healthRouter from "./routes/health.js";
@@ -44,6 +45,7 @@ app.post("/register", async (req, res) => {
 app.post("/login", async (req, res) => {
   try {
     const response = await axios.post(`http://localhost:8001/auth/login`, req.body);
+    console.log("✅ Login successful through gateway");
     res.status(response.status).json(response.data);
   } catch (error) {
     console.error("❌ Login failed through gateway:", error.message);
@@ -51,4 +53,11 @@ app.post("/login", async (req, res) => {
       .status(error.response?.status || 500)
       .json(error.response?.data || { message: "Auth service error" });
   }
+});
+
+app.get("/protected", verifyToken, (req, res) => {
+  res.json({
+    message: "✅ Protected route accessed successfully",
+    user: req.user,
+  });
 });

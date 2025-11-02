@@ -1,11 +1,12 @@
-import React from 'react'
+import { RegisterForm } from "@/components/register";
+import React from "react";
 
-const page = () => {
+const RegisterPage = () => {
   return (
-    <div>
-      rvoiw
+    <div className="flex justify-center items-center">
+      <RegisterForm />
     </div>
-  )
-}
+  );
+};
 
-export default page
+export default RegisterPage;

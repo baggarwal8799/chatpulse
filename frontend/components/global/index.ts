@@ -1,2 +1,3 @@
-export { default as GlobalInput } from "@/components/global/GlobalInput";
-export { default as GlobalButton } from "@/components/global/GlobalButton";
+export { default as Navbar } from "@/components/global/Navbar";
+export { default as showSuccess } from "@/components/global/showSuccess";
+export { default as showError } from "@/components/global/showError";

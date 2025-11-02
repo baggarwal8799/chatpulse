@@ -14,5 +14,5 @@ app.use("/auth", router);
 app.listen(PORT, async () => {
   console.log(`🚀 Auth Service running on port ${PORT}`);
   await initDB();
-  await startConsumer();
+  // await startConsumer();
 });

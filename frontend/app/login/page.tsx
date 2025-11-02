@@ -1,17 +1,13 @@
-import React from "react";
-import LoginForm from "@/components/login";
+import { LoginForm } from '@/components/login'
+import { Input } from '@/components/ui/input'
+import React from 'react'
 
-const LoginPage = () => {
+const page = () => {
   return (
-    <div className="flex items-center justify-center bg-zinc-950">
-      <div className="w-full max-w-md p-8 rounded-2xl bg-zinc-900 border border-zinc-800 shadow-2xl">
-        <h1 className="text-3xl font-semibold mb-6 text-center text-zinc-100">
-          Login
-        </h1>
-        <LoginForm />
-      </div>
+    <div className="flex justify-center items-center">
+      <LoginForm />
     </div>
-  );
-};
+  )
+}
 
-export default LoginPage;
+export default page

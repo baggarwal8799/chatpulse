@@ -1,2 +1,1 @@
-import LoginForm from "./LoginForm";
-export default LoginForm;
+export { default as LoginForm } from "@/components/login/LoginForm";

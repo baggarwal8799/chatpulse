@@ -23,14 +23,14 @@ export const startConsumer = async () => {
       const user = JSON.parse(message.value.toString());
       console.log("📥 Received user registration event:", user);
 
-      const { first_name, last_name, email, password } = user;
+      const { firstName, lastName, email, password } = user;
       const password_hash = await bcrypt.hash(password, 10);
 
       try {
         await pool.query(
           `INSERT INTO users (first_name, last_name, email, password_hash)
            VALUES ($1, $2, $3, $4)`,
-          [first_name, last_name, email, password_hash]
+          [firstName, lastName, email, password_hash]
         );
         console.log("✅ User saved to database");
       } catch (err) {
